@@ -1,0 +1,6 @@
+{
+  "name": "Navidad para Joel",
+  "description": "Un calendario de adviento navideño romántico, lleno de mensajes, recuerdos, videos y personajes especiales hecho con amor por Geovanna para Joel.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
